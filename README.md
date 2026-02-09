@@ -1,3 +1,3 @@
-Same like GooglgDrive 
+Same like GoogleDrive 
 
 you can upload your folder and file here. Furthermore, you also can change the data inside file
